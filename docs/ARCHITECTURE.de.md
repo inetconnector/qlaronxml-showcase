@@ -1,6 +1,6 @@
-# CleanXML v1.0.0 — Integrationsarchitektur
+# VrelonXML v1.0.0 — Integrationsarchitektur
 
 1. **Host-Anwendung** (Python, C#, Go, Rust, Java, PHP, C/C++ oder Browser-WASM) übergibt strukturierte Eingaben (`samples/inputs/order.xml`).
-2. **Stabile C-ABI / WASM-Grenze** (`cleanxml_ffi`) arbeitet deterministisch und 100 % ohne Netzwerkkontakt.
-3. **Offline-Ed25519-Lizenzierung** (`CLEANXML1.0-1....`) prüft Lizenzen vollständig air-gapped.
+2. **Stabile C-ABI / WASM-Grenze** (`vrelonxml_ffi`) arbeitet deterministisch und 100 % ohne Netzwerkkontakt.
+3. **Offline-Ed25519-Lizenzierung** (`VRELONXML1.0-1....`) prüft Lizenzen vollständig air-gapped.
 4. **Verifizierte Lieferkette:** BSI TR-03183-2 CycloneDX 1.6 SBOM unter https://renderlabels.com/sbom/.

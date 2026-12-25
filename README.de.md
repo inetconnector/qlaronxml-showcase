@@ -2,19 +2,19 @@
   <a href="./README.md">🇺🇸 English</a> · <strong>🇩🇪 Deutsch</strong>
 </p>
 
-# CleanXML (`v1.0.0`) — Offizielles Public Showcase
+# VrelonXML (`v1.0.0`) — Offizielles Public Showcase
 
 [![RenderLabels Suite](https://img.shields.io/badge/RenderLabels-SDK%20Suite-0f766e)](https://renderlabels.com/products/)
-[![Version](https://img.shields.io/badge/Version-v1.0.0-0f4c81)](https://renderlabels.com/de/cleanxml/)
-[![Rust](https://img.shields.io/badge/Core-Pure%20Rust-ea580c)](https://renderlabels.com/de/cleanxml/)
-[![SBOM](https://img.shields.io/badge/BSI%20TR--03183--2-CycloneDX%201.6-047857)](https://renderlabels.com/sbom/cleanxml-1.0.0.cdx.json)
+[![Version](https://img.shields.io/badge/Version-v1.0.0-0f4c81)](https://renderlabels.com/de/vrelonxml/)
+[![Rust](https://img.shields.io/badge/Core-Pure%20Rust-ea580c)](https://renderlabels.com/de/vrelonxml/)
+[![SBOM](https://img.shields.io/badge/BSI%20TR--03183--2-CycloneDX%201.6-047857)](https://renderlabels.com/sbom/vrelonxml-1.0.0.cdx.json)
 [![License](https://img.shields.io/badge/Demo%20Code-MIT-64748b)](./LICENSE)
 
 > **Zero-Dependency Rust XML 1.0/1.1, C14N, XSD 1.1, RELAX NG, XPath/XQuery 3.1 & XSLT 3.0 SDK**
 >
-> 🌐 **Produktseite (DE):** https://renderlabels.com/de/cleanxml/ · 📖 **Handbuch:** https://renderlabels.com/cleanxml/manual.html · 🧪 **Live WASM Playground:** https://renderlabels.com/cleanxml/#playground
+> 🌐 **Produktseite (DE):** https://renderlabels.com/de/vrelonxml/ · 📖 **Handbuch:** https://renderlabels.com/vrelonxml/manual.html · 🧪 **Live WASM Playground:** https://renderlabels.com/vrelonxml/#playground
 
-![CleanXML Preview](./samples/previews/preview.svg)
+![VrelonXML Preview](./samples/previews/preview.svg)
 
 ## Überblick & Kernfunktionen
 
@@ -25,7 +25,7 @@
 
 - **Unterstützte Plattformen:** `win-x64, linux-x64, linux-x86, linux-arm64, linux-armhf, wasm32`
 - **Sprach-Bindings:** `C, C++, C#/.NET, Go, Python, Node.js/WASM, PHP, Java, Rust`
-- **Offline-Lizenzierung:** RFC 8032 Ed25519 (`CLEANXML1.0-1....`) — kein Phone-Home, keine Telemetrie, 100 % Air-Gap-fähig.
+- **Offline-Lizenzierung:** RFC 8032 Ed25519 (`VRELONXML1.0-1....`) — kein Phone-Home, keine Telemetrie, 100 % Air-Gap-fähig.
 
 ## Branchen- & Einsatzszenarien
 
@@ -40,11 +40,11 @@
 
 ```bash
 # 1. Showcase-Repository klonen
-git clone https://github.com/renderlabels/cleanxml-showcase.git
-cd cleanxml-showcase
+git clone https://github.com/renderlabels/vrelonxml-showcase.git
+cd vrelonxml-showcase
 
 # 2. Offizielles Multi-Architektur-SDK von renderlabels.com laden
-#    https://renderlabels.com/cleanxml/cleanxml-sdk-1.0.0.zip
+#    https://renderlabels.com/vrelonxml/vrelonxml-sdk-1.0.0.zip
 
 # 3. Python-Schnellstart ausführen
 python examples/python/quickstart.py
@@ -58,7 +58,7 @@ python examples/scenarios/enterprise_scenario.py
 ```mermaid
 flowchart LR
   In["Synthetischer Input<br/>samples/inputs/order.xml"] --> App["Host-App<br/>Python / C# / Go / Rust / WASM"]
-  App --> ABI["Stabile C-ABI / WASM-ABI<br/>CleanXML v1.0.0"]
+  App --> ABI["Stabile C-ABI / WASM-ABI<br/>VrelonXML v1.0.0"]
   ABI --> Out["Deterministischer Output<br/>SVG / PDF / JSON / Validierung"]
 ```
 
@@ -68,10 +68,10 @@ Siehe [docs/ARCHITECTURE.de.md](./docs/ARCHITECTURE.de.md) für Details.
 
 | Workload | Schnittstelle | p50 | p95 | Durchsatz |
 |---|---|---:|---:|---:|
-| XML 1.0 Parse + Infoset (40 items) | `Python ctypes -> cleanxml_ffi.dll` | 249.5 µs | 281.3 µs | **3,978.0 ops/s** |
-| Canonical XML 1.1 (C14N) | `Python ctypes -> cleanxml_ffi.dll` | 301.3 µs | 326.4 µs | **3,318.6 ops/s** |
-| XSD 1.1 Compile + Validate + PSVI | `Python ctypes -> cleanxml_ffi.dll` | 506.5 µs | 577.8 µs | **2,061.4 ops/s** |
-| XSLT 3.0 Compile + Transform | `Python ctypes -> cleanxml_ffi.dll` | 190.0 µs | 195.6 µs | **5,253.5 ops/s** |
+| XML 1.0 Parse + Infoset (40 items) | `Python ctypes -> vrelonxml_ffi.dll` | 249.5 µs | 281.3 µs | **3,978.0 ops/s** |
+| Canonical XML 1.1 (C14N) | `Python ctypes -> vrelonxml_ffi.dll` | 301.3 µs | 326.4 µs | **3,318.6 ops/s** |
+| XSD 1.1 Compile + Validate + PSVI | `Python ctypes -> vrelonxml_ffi.dll` | 506.5 µs | 577.8 µs | **2,061.4 ops/s** |
+| XSLT 3.0 Compile + Transform | `Python ctypes -> vrelonxml_ffi.dll` | 190.0 µs | 195.6 µs | **5,253.5 ops/s** |
 
 ## Standards, Konformität & Transparente Grenzen
 
@@ -96,5 +96,5 @@ Siehe [docs/ARCHITECTURE.de.md](./docs/ARCHITECTURE.de.md) für Details.
 
 - **Showcase-Code in diesem Repo:** MIT-Lizenz ([LICENSE](./LICENSE))
 - **Kommerzielle SDK-Binärdateien & 14-Tage-Testkey:** https://renderlabels.com/pricing.html
-- **CycloneDX 1.6 SBOM:** https://renderlabels.com/sbom/cleanxml-1.0.0.cdx.json
+- **CycloneDX 1.6 SBOM:** https://renderlabels.com/sbom/vrelonxml-1.0.0.cdx.json
 - **Umbrella Suite Hub (alle 12 SDKs):** https://github.com/renderlabels/renderlabels-suite-showcase

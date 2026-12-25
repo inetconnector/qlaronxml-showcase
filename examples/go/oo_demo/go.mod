@@ -1,3 +1,3 @@
-module renderlabels/cleanxml_oo
+module renderlabels/vrelonxml_oo
 
 go 1.21

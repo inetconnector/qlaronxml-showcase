@@ -26,14 +26,14 @@ func readCstr(p uintptr) string {
 func main() {
 	dllPath := os.Args[1]
 	dll := syscall.NewLazyDLL(dllPath)
-	verPtr, _, _ := dll.NewProc("cleanxml_version").Call()
-	h, _, _ := dll.NewProc("cleanxml_session_new").Call()
+	verPtr, _, _ := dll.NewProc("vrelonxml_version").Call()
+	h, _, _ := dll.NewProc("vrelonxml_session_new").Call()
 	events := 0
 	cb := syscall.NewCallback(func(h, ev, payload, ud uintptr) uintptr { events++; return 0 })
-	dll.NewProc("cleanxml_session_set_event_callback").Call(h, cb, 0)
-	dll.NewProc("cleanxml_session_set_property").Call(h, cstr("max_depth"), cstr("64"))
-	s := "<r><v>42</v></r>"; dll.NewProc("cleanxml_session_load").Call(h, cstr(s), uintptr(len(s)))
-	dll.NewProc("cleanxml_session_close").Call(h)
+	dll.NewProc("vrelonxml_session_set_event_callback").Call(h, cb, 0)
+	dll.NewProc("vrelonxml_session_set_property").Call(h, cstr("max_depth"), cstr("64"))
+	s := "<r><v>42</v></r>"; dll.NewProc("vrelonxml_session_load").Call(h, cstr(s), uintptr(len(s)))
+	dll.NewProc("vrelonxml_session_close").Call(h)
 	if events < 1 { panic("expected >= 1 native event") }
-	fmt.Printf("CleanXml Go OO FFI PASS (version=%s, events=%d)\n", readCstr(verPtr), events)
+	fmt.Printf("VrelonXml Go OO FFI PASS (version=%s, events=%d)\n", readCstr(verPtr), events)
 }

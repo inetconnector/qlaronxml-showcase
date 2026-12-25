@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <AssemblyName>CleanXml.Sdk</AssemblyName><RootNamespace>RenderLabels.CleanXml</RootNamespace>
+    <AssemblyName>VrelonXml.Sdk</AssemblyName><RootNamespace>RenderLabels.VrelonXml</RootNamespace>
   </PropertyGroup>
-  <ItemGroup><Compile Include="CleanXmlSdk.cs" /></ItemGroup>
+  <ItemGroup><Compile Include="VrelonXmlSdk.cs" /></ItemGroup>
 </Project>
